@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quillbrook demo store with an AI support assistant</title>
+  <meta name="description" content="Live demo of an AI support assistant that answers from a store's help pages, cites its sources and hands off to a person when unsure.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="demo-bar">
+    <div class="inner">
+      <p>This is a demo. Quillbrook is a fictional store: the assistant in the corner answers from the help pages below and hands you to a person when it can't.</p>
+      <nav aria-label="Demo links">
+        <a href="/triage">Try the triage agent</a>
+        <a href="https://github.com/your-username/ai-support-desk">See the code</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="store-header">
+    <div class="inner">
+      <a class="wordmark" href="/">Quillbrook</a>
+      <nav aria-label="Store"><a href="#help">Help pages</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="inner">
+        <svg class="nib" viewBox="0 0 200 350" role="img" aria-label="Fountain pen nib">
+          <path d="M38 26 C 36 120, 70 214, 100 302 C 130 214, 164 120, 162 26 Q 100 8 38 26 Z"
+                fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M58 58 Q 100 42 142 58" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M64 84 Q 100 70 136 84" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M72 110 Q 100 99 128 110" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <circle cx="100" cy="158" r="9.5" fill="none" stroke="currentColor" stroke-width="3"/>
+          <line x1="100" y1="168" x2="100" y2="299" stroke="currentColor" stroke-width="2.6"/>
+          <path class="drop" d="M100 312 C 94 323, 90 330, 90 335 A 10 10 0 0 0 110 335 C 110 330, 106 323, 100 312 Z"/>
+        </svg>
+        <div>
+          <h1>Pens, ink and paper that work well together</h1>
+          <p>Fountain pens, bottled ink and 100 gsm notebooks, shipped to over 40 countries. Questions about an order? The assistant answers from our help pages and shows where each answer comes from.</p>
+          <button class="button" type="button" id="ask">Ask the assistant</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="help" id="help" aria-labelledby="help-title">
+      <h2 id="help-title">Help pages</h2>
+      <p>Everything the assistant knows comes from these pages. Ask it something that isn't covered here and it passes you to the team instead of guessing.</p>
+      <dl class="topics">
+        <div><dt>Shipping and delivery</dt><dd>Dispatch in 1–2 business days, standard delivery in 4–7, free over $50.</dd></div>
+        <div><dt>Returns and refunds</dt><dd>30 days to return unused items; refunds arrive within 5–7 business days.</dd></div>
+        <div><dt>Damaged or wrong items</dt><dd>Report within 7 days with a photo for a replacement or a refund.</dd></div>
+        <div><dt>Orders and tracking</dt><dd>What each order status means, and changes within 2 hours of ordering.</dd></div>
+        <div><dt>Payments and billing</dt><dd>Cards, PayPal and UPI, and what to do if you see two charges.</dd></div>
+        <div><dt>Pen care</dt><dd>Which ink to use, cleaning, nib sizes, paper and leather.</dd></div>
+        <div><dt>Warranty</dt><dd>Two years on pens against manufacturing defects.</dd></div>
+        <div><dt>Account and privacy</dt><dd>Password resets, email changes and deleting your data.</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">Quillbrook is a fictional store made for this demo. Built by Shivansh Gupta with Python, FastAPI and an OpenAI-compatible LLM.</div>
+  </footer>
+
+  <script>
+    document.getElementById("ask").addEventListener("click", () => window.dispatchEvent(new Event("ai-support:open")));
+  </script>
+  <!-- The whole widget is this one tag. A client pastes it into their own site. -->
+  <script src="/static/widget.js"
+          data-company="Quillbrook"
+          data-email="support@quillbrook.example"
+          data-open="true"
+          data-suggestions="How long do refunds take?|Can I use India ink in my fountain pen?|Do you ship express to Canada?|Do you sell laptops?"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{"q": "How long does standard shipping take?", "doc": "shipping"}
+{"q": "Is shipping free?", "doc": "shipping"}
+{"q": "Do I have to pay customs fees on an international order?", "doc": "shipping"}
+{"q": "Tracking says delivered but the parcel isn't here", "doc": "shipping"}
+{"q": "When should I order to get it before Christmas?", "doc": "shipping"}
+{"q": "how long till my package shows up", "doc": "shipping"}
+{"q": "Can I return an engraved pen?", "doc": "returns-refunds"}
+{"q": "How long do refunds take to show up?", "doc": "returns-refunds"}
+{"q": "Do I pay for return shipping?", "doc": "returns-refunds"}
+{"q": "Can I swap my notebook for a different colour?", "doc": "returns-refunds"}
+{"q": "My ink bottle arrived broken, what do I do?", "doc": "damaged-wrong-items"}
+{"q": "You sent me the wrong pen", "doc": "damaged-wrong-items"}
+{"q": "My new pen is leaking", "doc": "damaged-wrong-items"}
+{"q": "What does the delayed status mean?", "doc": "orders-tracking"}
+{"q": "Can I cancel my order?", "doc": "orders-tracking"}
+{"q": "I only got half of my order", "doc": "orders-tracking"}
+{"q": "Which payment methods do you accept?", "doc": "payments-billing"}
+{"q": "I see two charges on my card", "doc": "payments-billing"}
+{"q": "Can I use two discount codes at once?", "doc": "payments-billing"}
+{"q": "Can I use India ink in my fountain pen?", "doc": "product-care"}
+{"q": "How often should I clean my pen?", "doc": "product-care"}
+{"q": "Which nib is best for small handwriting?", "doc": "product-care"}
+{"q": "Is my pen covered if I dropped it?", "doc": "warranty"}
+{"q": "How do I make a warranty claim?", "doc": "warranty"}
+{"q": "How do I delete my data?", "doc": "account-privacy"}
+{"q": "The password reset email never came", "doc": "account-privacy"}
+{"q": "What are your support hours?", "doc": "contact"}
+{"q": "Can I call you?", "doc": "contact"}
+{"q": "Do you sell in bulk to companies?", "doc": "contact"}

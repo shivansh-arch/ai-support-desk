@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Triage agent demo: Quillbrook support inbox</title>
+  <meta name="description" content="Demo of an AI triage agent that reads support tickets, checks order data, drafts replies and routes risky cases to a person.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="demo-bar">
+    <div class="inner">
+      <p>Triage agent demo: the support inbox of a fictional store. The agent reads each ticket, checks order data and help pages, and drafts a reply. Nothing is ever sent.</p>
+      <nav aria-label="Demo links">
+        <a href="/">Back to the store</a>
+        <a href="https://github.com/your-username/ai-support-desk">See the code</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="desk-header">
+    <div class="inner">
+      <div>
+        <h1>Support inbox</h1>
+        <p id="mode">Checking whether the AI agent is on…</p>
+      </div>
+      <button class="button" id="triage-all" type="button">Triage all tickets</button>
+    </div>
+  </header>
+
+  <main class="desk">
+    <section class="inbox" aria-labelledby="inbox-title">
+      <h2 id="inbox-title" class="sr-only">Tickets</h2>
+      <ol id="tickets"></ol>
+      <div class="inbox-foot">
+        <details>
+          <summary>Write your own test ticket</summary>
+          <form class="new-ticket" id="new-ticket">
+            <label>From
+              <input name="from_email" type="email" required value="you@example.com">
+            </label>
+            <label>Subject
+              <input name="subject" maxlength="200" placeholder="Where is my order?">
+            </label>
+            <label>Message
+              <textarea name="body" required maxlength="5000" placeholder="Try an order number like QB-1042, or a refund request"></textarea>
+            </label>
+            <button class="button" type="submit">Add and triage</button>
+          </form>
+        </details>
+      </div>
+    </section>
+
+    <section class="detail" id="detail" aria-live="polite"></section>
+  </main>
+
+  <script src="/static/triage.js"></script>
+</body>
+</html>

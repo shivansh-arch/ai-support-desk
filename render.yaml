@@ -1,0 +1,23 @@
+# Render Blueprint: Render -> New -> Blueprint -> pick this repo. Free plan, no card needed.
+# Render asks for the values marked `sync: false` while creating the service.
+services:
+  - type: web
+    name: ai-support-desk
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: LLM_BASE_URL
+        value: https://api.groq.com/openai/v1
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_MODEL
+        sync: false
+      - key: USE_DENSE
+        value: "1"
+      - key: LLM_DAILY_CALL_LIMIT
+        value: "300"
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "30"

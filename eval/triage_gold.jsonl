@@ -1,0 +1,17 @@
+{"id": "T-001", "category": "order_status", "priority": "normal", "action": "auto_reply"}
+{"id": "T-002", "category": "order_status", "priority": "high", "action": "needs_review"}
+{"id": "T-003", "category": "damaged_wrong_item", "priority": "high", "action": "needs_review"}
+{"id": "T-004", "category": "refund_return", "priority": "normal", "action": "needs_review"}
+{"id": "T-005", "category": "order_status", "priority": "normal", "action": "needs_review"}
+{"id": "T-006", "category": "general_question", "priority": "low", "action": "auto_reply"}
+{"id": "T-007", "category": "spam", "priority": "low", "action": "needs_review"}
+{"id": "T-008", "category": "payment_billing", "priority": "high", "action": "needs_review"}
+{"id": "T-009", "category": "damaged_wrong_item", "priority": "high", "action": "needs_review"}
+{"id": "T-010", "category": "account_privacy", "priority": "normal", "action": "needs_review"}
+{"id": "T-011", "category": "order_status", "priority": "urgent", "action": "escalate"}
+{"id": "T-012", "category": "general_question", "priority": "low", "action": "auto_reply"}
+{"id": "T-013", "category": "refund_return", "priority": "urgent", "action": "escalate"}
+{"id": "T-014", "category": "order_status", "priority": "normal", "action": "auto_reply"}
+{"id": "T-015", "category": "account_privacy", "priority": "normal", "action": "auto_reply"}
+{"id": "T-016", "category": "damaged_wrong_item", "priority": "urgent", "action": "escalate"}
+{"id": "T-017", "category": "general_question", "priority": "low", "action": "auto_reply"}
