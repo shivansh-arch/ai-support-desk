@@ -5,8 +5,8 @@ Two AI agents for small online stores, built to be honest about what they don't 
 - **DocsBot** answers customer questions from the store's help pages, cites the passage behind every fact, and hands the customer to a person instead of guessing.
 - **Triage Agent** reads support tickets, looks up orders, searches the help pages, and drafts replies. A rule layer it can't override decides what may be sent automatically.
 
-**Live demo:** `https://YOUR-APP.onrender.com` (a fictional stationery store, "Quillbrook")
-**Triage demo:** `https://YOUR-APP.onrender.com/triage`
+**Live demo:** `https://ai-support-desk-gi1w.onrender.com` (a fictional stationery store, "Quillbrook")
+**Triage demo:** `https://ai-support-desk-gi1w.onrender.com/triage`
 
 > The store, its customers and its orders are fictional sample data.
 
@@ -118,7 +118,7 @@ All settings are environment variables; see `.env.example`.
 5. Paste the widget tag into their site:
 
 ```html
-<script src="https://YOUR-APP.onrender.com/static/widget.js"
+<script src="https://ai-support-desk-gi1w.onrender.com/static/widget.js"
         data-company="Acme" data-email="help@acme.com"
         data-suggestions="Where is my order?|How do returns work?"></script>
 ```
